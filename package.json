@@ -7,7 +7,7 @@
     "dev": "tsx server.ts",
     "start": "tsx server.ts",
     "build": "vite build",
-    "build:vercel": "npm run build && esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=server.bundle.mjs",
+    "build:vercel": "node -e \"require('node:fs').rmSync('public/assets',{recursive:true,force:true})\" && npm run build && node -e \"const fs=require('node:fs');fs.mkdirSync('public/assets',{recursive:true});fs.cpSync('dist/assets','public/assets',{recursive:true})\" && esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=server.bundle.mjs",
     "preview": "vite preview",
     "db:generate": "drizzle-kit generate --config=src/db/drizzle.config.ts",
     "db:migrate": "drizzle-kit migrate --config=src/db/drizzle.config.ts",

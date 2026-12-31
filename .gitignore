@@ -1,6 +1,7 @@
 node_modules/
 build/
 dist/
+public/assets/
 server.bundle.mjs
 coverage/
 .DS_Store
