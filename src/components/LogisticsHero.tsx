@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
 import { useI18n } from '../i18n/I18nContext';
 import { Search } from 'lucide-react';
+import coldChainImage from '../assets/images/facility_cold_chain_1793946216661.jpg';
+import fleetImage from '../assets/images/fleet_telematics_truck_1793946216558.jpg';
+import heroImage from '../assets/images/hero_cargo_logistics_1793946214753.jpg';
+import warehouseImage from '../assets/images/warehouse_automation_robotics_1793946216104.jpg';
 
 interface LogisticsHeroProps {
   onQuickTrack: (trackingNumber: string) => void;
@@ -28,7 +32,7 @@ export const LogisticsHero: React.FC<LogisticsHeroProps> = ({
         {/* Background Image with Scrim */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/src/assets/images/hero_cargo_logistics_1793946214753.jpg"
+            src={heroImage}
             alt="Transerve Global Cargo Hub at dusk"
             className="w-full h-full object-cover object-center opacity-35"
             referrerPolicy="no-referrer"
@@ -138,7 +142,7 @@ export const LogisticsHero: React.FC<LogisticsHeroProps> = ({
         <div className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs flex flex-col justify-between">
           <div className="h-48 overflow-hidden relative">
             <img
-              src="/src/assets/images/fleet_telematics_truck_1793946216558.jpg"
+              src={fleetImage}
               alt="Electric logistics transport truck"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -161,7 +165,7 @@ export const LogisticsHero: React.FC<LogisticsHeroProps> = ({
         <div className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs flex flex-col justify-between">
           <div className="h-48 overflow-hidden relative">
             <img
-              src="/src/assets/images/facility_cold_chain_1793946216661.jpg"
+              src={coldChainImage}
               alt="Pharmaceutical cold chain logistics facility"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -184,7 +188,7 @@ export const LogisticsHero: React.FC<LogisticsHeroProps> = ({
         <div className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs flex flex-col justify-between">
           <div className="h-48 overflow-hidden relative">
             <img
-              src="/src/assets/images/warehouse_automation_robotics_1793946216104.jpg"
+              src={warehouseImage}
               alt="Automated robotics sorting warehouse"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
